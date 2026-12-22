@@ -1,6 +1,9 @@
 AgriCare – Requirement Document1.
+
 Project Title
+
 AgriCare – Multilingual Crop Disease Case Reporting, Expert Consultation and Follow-up Management System
+
 2. Problem Statement
 Farmers often cannot get timely expert guidance when crops are affected by disease. They depend on local shops or travel to agricultural offices, which causes delay and crop loss. There is no simple digital platform to report crop problems with photos, get expert advice, and track follow-up.
 
